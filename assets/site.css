@@ -671,7 +671,7 @@ body{color:#3D4A57}
 .flogo-plate{display:inline-block;background:#fff;border-radius:6px;padding:8px 12px;margin-bottom:18px}
 .site-footer .flogo-plate .flogo{height:54px;margin:0}
 
-.certs{grid-template-columns:repeat(5,1fr)}
+.certs{grid-template-columns:repeat(6,1fr)}   /* 12 张证书：电脑 6×2，平板 3×4，手机 2×6，都排满 */
 @media (max-width:900px){.certs{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:520px){.certs{grid-template-columns:repeat(2,1fr)}}
 
@@ -1023,7 +1023,7 @@ dialog.wecom p{font-size:14px;color:var(--muted);margin:14px 0 16px}
 
 /* ======================= 七项统一（设计系统收口） ======================= */
 /* 3. 标题字体：内嵌思源黑体子集，Windows / Mac 一致 */
-@font-face{font-family:"UX Heading";src:url(fonts/heading-sc.woff2?v=18) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"UX Heading";src:url(fonts/heading-sc.woff2?v=19) format("woff2");font-weight:700;font-display:swap}
 h1,h2,h3,h4,.stat b{font-family:"UX Heading",var(--f-sans);font-weight:700}
 
 /* 4. 间距系统：板块 112 / 72，标题→内容 48 */

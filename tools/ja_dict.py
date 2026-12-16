@@ -766,3 +766,17 @@ T['We can connect you to the cloud over multiple diverse routes, so if one fails
 T['Internet access services']='法人インターネット接続サービス'
 T['Enterprise networking services']='企業ネットワークサービス'
 T['Cross-border network services']='国際ネットワークサービス'
+
+# 日本公司证书（2026-12）
+T.update({
+"Japan telecom carrier notification": "電気通信事業届出",
+"Notification No. A-08-24879": "届出番号 A-08-24879",
+"Japan company registration": "履歴事項全部証明書",
+"Incorporated August 6, 2026": "2026 年 8 月 6 日設立",
+})
+A.update({
+"Enlarge: Japan telecommunications business notification": "拡大：電気通信事業届出受理通知",
+"Japan telecommunications business notification": "電気通信事業届出受理通知",
+"Enlarge: Japan certificate of registered matters": "拡大：履歴事項全部証明書",
+"Japan certificate of registered matters": "履歴事項全部証明書",
+})
