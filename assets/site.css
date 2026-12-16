@@ -1023,7 +1023,7 @@ dialog.wecom p{font-size:14px;color:var(--muted);margin:14px 0 16px}
 
 /* ======================= 七项统一（设计系统收口） ======================= */
 /* 3. 标题字体：内嵌思源黑体子集，Windows / Mac 一致 */
-@font-face{font-family:"UX Heading";src:url(fonts/heading-sc.woff2?v=20) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"UX Heading";src:url(fonts/heading-sc.woff2?v=21) format("woff2");font-weight:700;font-display:swap}
 h1,h2,h3,h4,.stat b{font-family:"UX Heading",var(--f-sans);font-weight:700}
 
 /* 4. 间距系统：板块 112 / 72，标题→内容 48 */
@@ -1328,7 +1328,7 @@ main .card p,main .card li,main section ul li,main dd,main .tl p,main .feats p{c
 main .hero-copy>.lede{font-size:var(--t-lede)!important}
 @media (max-width:760px){main .hero-copy>.lede{font-size:clamp(13px,3.85vw,15px)!important}}
 /* 小字 */
-main .fine,main small:not(h3 small),main figcaption span,main .cert p,main .cert span:not(h3 span),main .sm-legend span,main .qr-cap,main .proc small,main .pt-title,main .rz-cat li,main .parks span,main .mdl span,main .tags span,main .stat span,main label,main legend,main .cl2 small,main .steps span{font-size:var(--t-small)!important;line-height:1.6!important}
+main .fine,main small:not(h3 small),main figcaption span,main .cert p,main .sm-legend span,main .qr-cap,main .proc small,main .pt-title,main .rz-cat li,main .parks span,main .mdl span,main .tags span,main .stat span,main label,main legend,main .cl2 small,main .steps span{font-size:var(--t-small)!important;line-height:1.6!important}
 /* 标注：英文小标签统一正文字体 */
 main .crumb,main .eyebrow,main .k,main .office em,main .contact-list em,main .case .tag,main .group,main .ovs em,main .lvl .k,main .hero-down span,main .steps li::before,main .cl2 em{font-size:var(--t-cap)!important;letter-spacing:.12em!important;font-weight:500!important;line-height:1.4!important;font-family:var(--f-sans)!important}
 /* 大数字：标题字体 */
@@ -1352,7 +1352,7 @@ main .lvl .t small{font-size:var(--t-small)!important;font-family:var(--f-sans)!
 /* 浅色背景 */
 main h1,main h2,main h3,main h4,main dt,main .stat b,main .case .side>b,main .office b,main .steps b,main .contact-list b,main .tl b,main .lvl b,main .proc span{color:var(--c-ink)!important}
 main p,main li,main dd,main td,main .lede,main .lede .nw,main .net-head p,main .card p,main .specs dd,main .faq p{color:var(--c-body)!important}
-main small,main .fine,main .crumb,main figcaption span,main .cert p,main .cert span:not(h3 span),main .sm-legend span,main .qr-cap,main .proc small,main .pt-title,main .stat span,main .steps span,main .case .side>span:not(.k),main .case .kpi span,main .office p,main .badges figcaption span,main .cl2 small,main .hero-down span{color:var(--c-mute)!important}
+main small,main .fine,main .crumb,main figcaption span,main .cert p,main .sm-legend span,main .qr-cap,main .proc small,main .pt-title,main .stat span,main .steps span,main .case .side>span:not(.k),main .case .kpi span,main .office p,main .badges figcaption span,main .cl2 small,main .hero-down span{color:var(--c-mute)!important}
 main .eyebrow,main .k,main .office em,main .contact-list em,main .cl2 em,main .ovs em,main .lvl .k,main .link,main .steps li::before,main .case .kpi strong,main .proc b,main .hero-eb,main .case .body h3::before{color:#035A9D!important}
 main summary,main .parks span,main .tags span,main .rz-cat li,main .ovs span,main .mdl b,main .pops b,main .pops span{color:var(--c-body)!important}
 main .mdl b{color:var(--c-ink)!important}
@@ -1859,3 +1859,7 @@ html[lang="ja"] main .hw td{word-break:normal}
 .arr{display:inline-block;transition:transform .2s ease-out}
 @media (hover:hover){a:hover>.arr,a.card:hover .arr,button:hover>.arr{transform:translateX(3px)}}
 @media (prefers-reduced-motion:reduce){.arr{transition:none}}
+
+/* 证书灰字：编号类型一行、号码一行，所有卡片一致（DESIGN.md 证书内容规范） */
+main .cert p .nob{display:block}
+html[lang="ja"] main .cert h3{word-break:auto-phrase}
