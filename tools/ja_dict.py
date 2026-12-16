@@ -769,8 +769,8 @@ T['Cross-border network services']='国際ネットワークサービス'
 
 # 日本公司证书（2026-12）
 T.update({
-"Japan telecom carrier notification": "電気通信事業届出",
-"Notification No. A-08-24879": "届出番号 A-08-24879",
+"Japan telecom carrier": "電気通信事業届出",
+
 "Japan company registration": "履歴事項全部証明書",
 "Incorporated August 6, 2026": "2026 年 8 月 6 日設立",
 })
@@ -780,3 +780,8 @@ A.update({
 "Enlarge: Japan certificate of registered matters": "拡大：履歴事項全部証明書",
 "Japan certificate of registered matters": "履歴事項全部証明書",
 })
+U.update({
+'<span class="nob">Hong Kong</span> telecom license': '香港通信事業ライセンス',
+})
+T.update({"SBO Licence No. 1878": "SBO ライセンス番号 1878"})
+U.update({'Notification No. <span class="nob">A-08-24879</span>': '届出番号 <span class="nob">A-08-24879</span>'})
